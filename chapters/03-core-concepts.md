@@ -147,7 +147,7 @@ free invocations.
 Declaring an aspect can be used to establish a connection with an new NPC
 (\aspect{The Barkeep Is From My Hometown}) or dictate their motives
 (\aspect{Traitorious Minon}), give a PC an item they need but might not have
-on them (\aspect{Put My Hair up with Lockpicks this Morning}), impose
+stated they have (\aspect{Put My Hair up with Lockpicks this Morning}), impose
 unfortunate circumstances on an enemy (\aspect{Knock-off AK-47s Jam a Lot!}),
 or even change the weather or scenery (\aspect{Sudden Snowstorm}).  The power
 of declaring an aspect comes from the fact that Aspects are true and so making
@@ -199,9 +199,9 @@ The GM can also compel story aspects:
 What follows is our generic list of ten Skills; they cover the basics of what
 we think characters will need to do during the course of play.
 
-We _highly_ recommend coming up with your own Skill list. By doing so, you are
-able to place emphasis on the actions that will be important in your game. For
-example, if your campaign is based around a group of fighter pilots on the
+We _**highly**_ recommend coming up with your own Skill list. By doing so, you
+are able to place emphasis on the actions that will be important in your game.
+For example, if your campaign is based around a group of fighter pilots on the
 edge of the galaxy, you might want to add a \skill{Piloting} skill. If instead
 the characters are paranormal investigators, you might want to break
 \skill{Insight} into \skill{Knowledge} and \skill{Search} as these actions
@@ -216,7 +216,7 @@ you have a hope of some more skill balance. -->
 | Skill               | Used For                                                            |
 |:--------------------|:--------------------------------------------------------------------|
 | \skill{Agility}     | Climbing, dodging, moving, including mounts and vehicles            |
-| \skill{Fight}       | Engaging in armed and unarmed melee combat                          |
+| \skill{Fight}       | Engaging in armed and unarmed mêlée combat                          |
 | \skill{Insight}     | Searching, tracking, finding, noticing, knowing                     |
 | \skill{Network}     | Knowing people, having access to things, having items on you        |
 | \skill{Performance} | Lying, singing, dancing, disguising                                 |
