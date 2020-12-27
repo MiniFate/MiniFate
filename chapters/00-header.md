@@ -5,7 +5,7 @@ date: Version 0.1
 
 documentclass: article
 classoption:
-  - twocolumn
+  #- twocolumn  # Currently broken with tables, see Bug #12
   - twoside
   - openany
 
