@@ -2,48 +2,39 @@
 
 ## Aspects
 
-An Aspect is a short phrase written about the in-game world by a player or the
-GM. Some Aspects are attached to characters, allowing the player or GM to
-express in their own words what makes the character unique and interesting.
-Other Aspects refer to the world around the characters, or the story taking
-place in it; an Aspect can be a detail within the current scene, a summary of
-the overarching plot arc, or literally any other phrase that the players or GM
-find pertinent.
+Aspects are the heart and soul of MiniFate. They are how the narrative
+interacts with the mechanics of the game, allowing what makes a good story to
+drive what happens when the dice are rolled. Aspects are how the players and
+the GM come to an agreed upon understanding of the characters, the setting,
+and the current scene.
 
-Aspects are the heart and soul of MiniFate. They have four roles, each of
-which is crucial to the game (and each of which will be explained in detail
-later):
+An Aspect is a short phrase that describes part of the in-game world. They can
+be last for the entire game, as is likely for the Aspects describing the
+setting, or for just an instant when appropriate. They are created when
+something is introduced to the game, they change as the story progresses,
+and they disappear when no longer appropriate.
 
--  **Aspects can be invoked for bonuses on rolls.** For example, if a roll
-   goes poorly while Eyegor is trying to sneak past some guards, he could pay
-   a fate point to invoke \aspect{Dark and Stormy Night} to improve the roll.
-   It makes sense that the dark would work to his advantage.
--  **Aspects can be compelled to create engaging plot twists and
-   complications.** For example, TODO blah blah blah.
--  **Aspects are always true, so they govern the sorts of play that make
-   sense.** For example, if Tor Byorn is \aspect{Grappled}, it wouldn't make
-   sense for him to run away, swing his hammer, or do anything else that
-   requires free movement until he escaped the grapple.
-- **Aspects can be used to flavor character skills and rolls, called
-  Aspect-Based Narration.** The \skill{Shoot} skill applies to all manner of
-  projectiles, from arrows to javelins to magic attacks. **SAMPLE
-  SORCERESS**'s Aspect \aspect{PYROMANCER Aspect} indicates that when she
-  rolls Shoot, she's probably doing so to throw a fireball... and that she
-  probably can't make any Shoot rolls if her fire magic is somehow suppressed.
+<!-- Where does this go? -->
+Aspects are the most powerful part of the MiniFate system; if there is
+something you need in your campaign that you feel is missing, you can make it
+with Aspects.
 
-Each character is created with two Aspects (see the character creation rules
-in chapter **X**). The player can use these Aspects to showcase whatever they
-feel is important about their character, such as their job (\aspect{Deep-Woods
-Lumberjack}), something important they carry (\aspect{Crown of a Deposed
-King}), what motivates them (\aspect{Lord Kellett Will Pay for the Greywood
-Massacre}), the sort of trouble they tend to get into (\aspect{Owes a Lot to
-the Wrong People}), and so on. These Aspects serve to introduce the character
-to the rest of the table. Characters gain more Aspects as time goes on, in
-order to illustrate their growth and the new relationships they form (as
-discussed in the character advancement rules in chapter **Y**).
+Aspects serve four roles:
 
-<!--TODO: Can they really showcase whatever they want at creation if we have a
-high concept and trouble aspect?-->
+- **Aspects are always true**: They dictate what sort of play makes sense and
+  what form a skill takes. If a character is \aspect{Grappled}, it would not
+  make sense for them to run away, swing a weapon, or do anything that
+  requires free movement. If a character is a \aspect{Pyromancer of the
+  Dancing Flame} then their \skill{Shoot} attack will probably take the form
+  of a conjured fireball; and they would be absolutely helpless if asked to
+  pick up a crossbow.
+- **Aspects can be invoked for a bonus on a roll**: If the dice say that
+  \aspect{Sherwood Forest's Greatest Archer} is about to miss a tough shot,
+  the player can spend a fatepoint to get a bonus on the roll.
+- **Aspects can be compelled to create engaging plot twists**: Twists and
+  turns make an engaging story; MiniFate encourages plot twists be
+  compensating players when the narrative turns against them.
+  <!-- This is also how players create aspects; compel the GM! -->
 
 ### Story Aspects
 
