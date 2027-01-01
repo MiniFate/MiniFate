@@ -6,7 +6,7 @@ requires-python = ">=3.12"
 [dependency-groups]
 # Headless Chromium tests of the built site (`make check-browser`).
 browser = [
-    "playwright>=1.65.2",
+    "playwright>=1.66.1",
     "pypdf>=7.2.0",
     "pytest>=8",
 ]
